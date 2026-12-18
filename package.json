@@ -1,0 +1,42 @@
+{
+  "name": "iso-2768-cnc",
+  "version": "1.0.0",
+  "description": "Zero-dependency DIN ISO 2768-1 general tolerances (f/m/c/v) and CNC batch capacity time calculator (ESM & Python).",
+  "type": "module",
+  "main": "./iso2768.mjs",
+  "exports": {
+    ".": "./iso2768.mjs"
+  },
+  "files": [
+    "iso2768.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "iso-2768",
+    "din-iso-2768",
+    "cnc",
+    "tolerances",
+    "machining",
+    "zerspanung",
+    "metallbau",
+    "fertigung",
+    "fertigungsheld"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://fertigungsheld.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/iso-2768-cnc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/iso-2768-cnc/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
